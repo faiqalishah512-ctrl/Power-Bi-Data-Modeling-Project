@@ -2,7 +2,7 @@
 
 An end-to-end data modeling project in Power BI. I took a raw dataset of 23 disconnected, inconsistent tables and rebuilt it into a clean, reporting-ready dimensional model with shared dimensions, a date table, core DAX measures and row-level security.
 
-> Built while following the Power BI course by [Data With Baraa](https://www.youtube.com/playlist?list=PLNcg_FV9n7qZge4KDGqGtqgiuVuhVZWzu). I completed the modeling, cleaning and measure work in Power BI Desktop.
+
 
 ---
 
