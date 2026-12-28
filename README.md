@@ -31,11 +31,11 @@ This is the kind of situation analysts often meet in real companies: many source
 
 **Before: raw, tangled tables with unclear relationships**
 
-!(before.png)
+![Before](before.png)
 
 **After: clean fact and dimension tables connected through shared dimensions**
 
-!(after.png)
+![After](after.png)
 
 ## What I built
 
